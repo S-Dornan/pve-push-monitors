@@ -4,7 +4,7 @@
 
 services:
   health-monitor:
-    image: ghcr.io/s-dornan/pve-push-monitor:latest@sha256:4bde6049a7afb284719c0f4f5310bd68df10746fb40c93d5234499aa109c95c5
+    image: ghcr.io/s-dornan/pve-push-monitor:latest@sha256:4322ba37386611994db939aaa68603b61287c66eacd4572fa472adb3c5dfaaeb
     container_name: uptime-kuma-health
     restart: always
     environment:
@@ -15,7 +15,7 @@ services:
       - CF_CLIENT_SECRET=${CF_CLIENT_SECRET}
 
   stream-monitor:
-    image: ghcr.io/s-dornan/pve-push-monitor:latest@sha256:4bde6049a7afb284719c0f4f5310bd68df10746fb40c93d5234499aa109c95c5
+    image: ghcr.io/s-dornan/pve-push-monitor:latest@sha256:4322ba37386611994db939aaa68603b61287c66eacd4572fa472adb3c5dfaaeb
     container_name: uptime-kuma-stream
     restart: always
     environment:
