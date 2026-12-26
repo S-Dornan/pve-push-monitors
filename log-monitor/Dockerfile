@@ -21,7 +21,7 @@ RUN bats monitor.bats
 # STAGE 2: PRODUCTION
 # ==========================================
 # Pulling the mathematically verified, minimal base you just built
-FROM ghcr.io/s-dornan/pve-prod-base@sha256:3076d195d4b1da22b7f5848e5f729b3660c26a580c0c272da9b1dd1e4e8b9e05
+FROM ghcr.io/s-dornan/pve-prod-base@sha256:2c521f5746648a910d9718eb5b9154a4cff710933f882fc30bbec7117021f549
 
 # Add path to BusyBox
 ENV PATH="/usr/bin:/bin:/busybox"
