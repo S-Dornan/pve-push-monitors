@@ -4,7 +4,7 @@
 # ==========================================
 # STAGE 1: TESTING
 # ==========================================
-FROM debian:13 AS tester
+FROM debian:13@sha256:db311a288aef4e4e0a3c2c1de9a948150774c7a16ac449fc117c899faff8902c AS tester
 
 RUN apt-get update && \
     apt-get install -y bats && \
